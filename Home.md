@@ -1,4 +1,19 @@
 Welcome to the LAN-monitoring wiki!
+# Summary
+A host monitoring is a great tool to help monitor a Local Area Network (LAN). It works by sending an ICMP echo request to the network host. 
+It automates the network troubleshooting process and makes it more efficient for a user. 
+
+# Goal
+1. Automate the pinging process by adding every printer hostname into the script. 
+2. Help to make network troubleshooting more efficient. 
+
+# How it works?
+1. The computer will send an Internet Control Message Protocol (ICMP) echo request on the network to the host and 
+this will be picked up by the router.
+2. The router will route the ICMP to the host, and wait for a reply.
+3. If the host is available it will respond to the request and let the router know that it's available.
+    a. If the host isn’t available the router will acknowledge that it received no packet back.
+4. The router will send the result back to the computer letting it know if the host is up or down.
 
 # Specification 
 
